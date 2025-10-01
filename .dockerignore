@@ -1,0 +1,16 @@
+# Ignore Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Ignore Git files
+.git/
+.gitignore
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore large datasets or notebooks (optional)
+*.csv
+*.ipynb
